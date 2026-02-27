@@ -93,9 +93,9 @@ Kaggleの「House Prices - Advanced Regression Techniques」コンペティシ�
     図2　特徴量重要度
 
    ## ディレクトリ構成
-- `01_EDA_and_Visualization.ipynb`: 
+- `Analysis.ipynb.ipynb`: 
     - データの可視化
-- `02_Model_Training_and_Inference.ipynb`: 
+- `Model_Training.ipynb`: 
     - 自作パイプラインを用いた前処理、LightGBMによる学習、K-Fold交差検証、最終予測。
 - `README.md`: 本プロジェクトの解説資料
 - `submission.csv`: 最終的な予測出力ファイル
