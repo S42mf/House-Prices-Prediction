@@ -87,7 +87,7 @@ Kaggleの「House Prices - Advanced Regression Techniques」コンペティシ�
 
      評価指標: RMSLE (Root Mean Squared Logarithmic Error)
 
-     特徴量重要度: 分析の結果、建物の全体的な品質（OverallQual）と居住面積（GrLivArea）が最も予測に寄与していることが確認された。
+     特徴量重要度: 分析の結果、建物の全体的な品質（OverallQual）と居住面積（GrLivArea）が最も予測に寄与
      <img width="552" height="379" alt="FI" src="https://github.com/user-attachments/assets/dcd6e1f8-eb77-443f-bd3f-71baf5b04ecb" />
 
     図2　特徴量重要度
